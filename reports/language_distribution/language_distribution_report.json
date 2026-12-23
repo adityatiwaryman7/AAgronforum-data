@@ -1,0 +1,46 @@
+{
+  "by_split_language": {
+    "train": {
+      "hi": 132600,
+      "hinglish": 110500,
+      "en": 198900
+    },
+    "validation": {
+      "hinglish": 13859,
+      "en": 24895,
+      "hi": 16496
+    },
+    "test": {
+      "hi": 16496,
+      "hinglish": 13859,
+      "en": 24895
+    },
+    "challenge": {
+      "hi": 15026,
+      "hinglish": 12465,
+      "en": 22509
+    }
+  },
+  "by_split_script": {
+    "train": {
+      "Latin_Romanized": 33157,
+      "Devanagari": 99443,
+      "Latin": 309400
+    },
+    "validation": {
+      "Latin": 38754,
+      "Devanagari": 12441,
+      "Latin_Romanized": 4055
+    },
+    "test": {
+      "Devanagari": 12441,
+      "Latin": 38754,
+      "Latin_Romanized": 4055
+    },
+    "challenge": {
+      "Devanagari": 11154,
+      "Latin": 34974,
+      "Latin_Romanized": 3872
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "cross_split_exact_leakage": 0,
+  "cross_split_paraphrase_leakage": 0,
+  "cross_split_school_overlap": 0,
+  "leakage_free": true
+}

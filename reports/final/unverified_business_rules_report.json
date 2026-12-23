@@ -1,0 +1,21 @@
+{
+  "note": "All synthetic rules are marked SYNTHETIC_ASSUMPTION or REQUIRES_DOMAIN_REVIEW; none are claimed as official statutory or Aagron production policies.",
+  "requires_domain_review_count": 15,
+  "requires_domain_review_ids": [
+    "220",
+    "241",
+    "247",
+    "248",
+    "425",
+    "426",
+    "428",
+    "429",
+    "504",
+    "510",
+    "528",
+    "555",
+    "745",
+    "746",
+    "826"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "generated_at_utc": "2026-12-23T13:34:58.393094+00:00",
+  "total_unique_accepted_records": 602500,
+  "split_counts": {
+    "train": 442000,
+    "validation": 55250,
+    "test": 55250,
+    "challenge": 50000
+  },
+  "unique_activities_covered": 880,
+  "invalid_schema_records": 0,
+  "duplicate_record_ids": 0,
+  "exact_duplicates": 0,
+  "cross_split_exact_leakage": 0,
+  "cross_split_paraphrase_leakage": 0,
+  "cross_split_school_overlap": 0,
+  "business_rule_failures": 0,
+  "permission_failures": 0,
+  "tool_schema_failures": 0,
+  "replay_failures": 0,
+  "estimated_total_tokens_text_only": 51776608,
+  "average_turns_per_record": 2.07,
+  "canonical_jsonl_size_bytes": {
+    "train": 1346286912,
+    "validation": 170426561,
+    "test": 169207673,
+    "challenge": 156381706
+  },
+  "total_canonical_size_mb": 1756.96,
+  "stratified_review_sample_count": 4400,
+  "human_review_status": "PENDING_HUMAN_REVIEW",
+  "real_erp_contract_compatibility": "SIMULATED",
+  "system_resources": {
+    "os_name": "Windows 11",
+    "python_version": "3.12.9",
+    "cpu_cores_physical": 6,
+    "cpu_cores_logical": 12,
+    "ram_total_gb": 5.86,
+    "ram_available_gb": 0.67,
+    "disk_free_gb": 8.37,
+    "gpu_available": true,
+    "ollama_available": false,
+    "recommended_batch_size": 1000,
+    "recommended_workers": 1
+  }
+}

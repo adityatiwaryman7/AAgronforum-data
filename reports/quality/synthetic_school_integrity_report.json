@@ -1,0 +1,48 @@
+{
+  "database_path": "C:\\Users\\ADITYA TIWARI\\OneDrive\\Desktop\\DatasetAagronautonumusBrain\\Aagron-Autonomous-Brain-Datasets\\synthetic_database\\generated_worlds\\aagron_worlds.db",
+  "foreign_key_violations": 0,
+  "integrity_passed": true,
+  "split_isolation_verified": true,
+  "worlds": {
+    "train": {
+      "world_id": "WORLD-TRAIN-001",
+      "schools": 4,
+      "campuses": 6,
+      "students": 240,
+      "guardians": 240,
+      "staff": 126,
+      "bus_routes": 24,
+      "invoices": 240
+    },
+    "validation": {
+      "world_id": "WORLD-VALIDATION-001",
+      "schools": 2,
+      "campuses": 3,
+      "students": 120,
+      "guardians": 120,
+      "staff": 63,
+      "bus_routes": 12,
+      "invoices": 120
+    },
+    "test": {
+      "world_id": "WORLD-TEST-001",
+      "schools": 2,
+      "campuses": 3,
+      "students": 120,
+      "guardians": 120,
+      "staff": 63,
+      "bus_routes": 12,
+      "invoices": 120
+    },
+    "challenge": {
+      "world_id": "WORLD-CHALLENGE-001",
+      "schools": 2,
+      "campuses": 3,
+      "students": 120,
+      "guardians": 120,
+      "staff": 63,
+      "bus_routes": 12,
+      "invoices": 120
+    }
+  }
+}

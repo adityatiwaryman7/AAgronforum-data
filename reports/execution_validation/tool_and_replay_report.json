@@ -1,0 +1,28 @@
+{
+  "total_records_replayed": 602500,
+  "tool_schema_failures": 0,
+  "state_replay_failures": 0,
+  "tool_usage_counts": {
+    "get_student_profile": 147982,
+    "get_class_timetable": 83209,
+    "get_teacher_availability": 83209,
+    "get_transport_assignment": 80414,
+    "get_bus_location": 80414,
+    "get_student_attendance": 72798,
+    "get_fee_balance": 66610,
+    "get_payment_status": 66610,
+    "get_active_policy": 62479,
+    "get_exam_results": 58212,
+    "create_approval_request": 55298,
+    "create_support_ticket": 54422,
+    "draft_notification": 45663,
+    "get_inventory_status": 26711,
+    "get_refund_status": 17489,
+    "calculate_refund": 17489,
+    "get_guardian_relationship": 16972,
+    "verify_execution_result": 11123,
+    "retrieve_academic_material": 5296
+  },
+  "contract_status": "SIMULATED_INTERFACE",
+  "passed": true
+}

@@ -1,0 +1,63 @@
+{
+  "total_records_checked": 602500,
+  "duplicate_record_ids": 0,
+  "exact_duplicates": 0,
+  "cross_split_exact_leakage": 0,
+  "checkpoint_dedup_stats": {
+    "challenge": {
+      "split": "challenge",
+      "activities_tracked": 880,
+      "activities_completed": 880,
+      "target_total": 50000,
+      "generated_total": 50003,
+      "accepted_total": 50000,
+      "rejected_total": 0,
+      "duplicate_total": 3,
+      "regenerated_total": 3
+    },
+    "pilot": {
+      "split": "pilot",
+      "activities_tracked": 20,
+      "activities_completed": 20,
+      "target_total": 2000,
+      "generated_total": 2003,
+      "accepted_total": 2000,
+      "rejected_total": 0,
+      "duplicate_total": 3,
+      "regenerated_total": 3
+    },
+    "test": {
+      "split": "test",
+      "activities_tracked": 880,
+      "activities_completed": 880,
+      "target_total": 55250,
+      "generated_total": 55253,
+      "accepted_total": 55250,
+      "rejected_total": 0,
+      "duplicate_total": 3,
+      "regenerated_total": 3
+    },
+    "train": {
+      "split": "train",
+      "activities_tracked": 880,
+      "activities_completed": 880,
+      "target_total": 442000,
+      "generated_total": 442087,
+      "accepted_total": 442000,
+      "rejected_total": 0,
+      "duplicate_total": 87,
+      "regenerated_total": 87
+    },
+    "validation": {
+      "split": "validation",
+      "activities_tracked": 880,
+      "activities_completed": 880,
+      "target_total": 55250,
+      "generated_total": 55255,
+      "accepted_total": 55250,
+      "rejected_total": 0,
+      "duplicate_total": 5,
+      "regenerated_total": 5
+    }
+  }
+}

@@ -1,0 +1,633 @@
+{
+  "source_pdf": "C:\\Users\\ADITYA TIWARI\\OneDrive\\Desktop\\DatasetAagronautonumusBrain\\Aagron-Autonomous-Brain-Datasets\\source\\original_pdf\\Aagron_880_Activity_Datasets_White.pdf",
+  "source_sha256": "B05FF0924563241E59A5ECD07DFCF668DFECDD78AE972A34836727103EB0F498",
+  "extracted_at_utc": "2026-12-23T13:23:52.936236+00:00",
+  "total_pages_expected": 88,
+  "total_pages_processed": 88,
+  "total_activities_expected": 880,
+  "total_activities_extracted": 880,
+  "unique_activity_ids": 880,
+  "sequential_001_to_880": true,
+  "missing_ids": [],
+  "duplicate_ids": [],
+  "activities_with_empty_fields": [],
+  "validation_passed": true,
+  "pages": [
+    {
+      "page": 1,
+      "section": "Voice, chat and reception",
+      "activity_count": 10,
+      "first_id": "001",
+      "last_id": "010"
+    },
+    {
+      "page": 2,
+      "section": "Student app and weekly family updates",
+      "activity_count": 10,
+      "first_id": "011",
+      "last_id": "020"
+    },
+    {
+      "page": 3,
+      "section": "Student voice and confidential concerns",
+      "activity_count": 10,
+      "first_id": "021",
+      "last_id": "030"
+    },
+    {
+      "page": 4,
+      "section": "Parent and guardian services",
+      "activity_count": 10,
+      "first_id": "031",
+      "last_id": "040"
+    },
+    {
+      "page": 5,
+      "section": "Messaging, appointments and group replies",
+      "activity_count": 10,
+      "first_id": "041",
+      "last_id": "050"
+    },
+    {
+      "page": 6,
+      "section": "School website and online forms",
+      "activity_count": 10,
+      "first_id": "051",
+      "last_id": "060"
+    },
+    {
+      "page": 7,
+      "section": "Admissions and joining school",
+      "activity_count": 10,
+      "first_id": "061",
+      "last_id": "070"
+    },
+    {
+      "page": 8,
+      "section": "Admissions and seat allocation",
+      "activity_count": 10,
+      "first_id": "071",
+      "last_id": "080"
+    },
+    {
+      "page": 9,
+      "section": "Student placement, promotion and withdrawal",
+      "activity_count": 10,
+      "first_id": "081",
+      "last_id": "090"
+    },
+    {
+      "page": 10,
+      "section": "Office requests, certificates and correspondence",
+      "activity_count": 10,
+      "first_id": "091",
+      "last_id": "100"
+    },
+    {
+      "page": 11,
+      "section": "Timetables and room bookings",
+      "activity_count": 10,
+      "first_id": "101",
+      "last_id": "110"
+    },
+    {
+      "page": 12,
+      "section": "Syllabus and lesson planning",
+      "activity_count": 10,
+      "first_id": "111",
+      "last_id": "120"
+    },
+    {
+      "page": 13,
+      "section": "Digital courses and live classes",
+      "activity_count": 10,
+      "first_id": "121",
+      "last_id": "130"
+    },
+    {
+      "page": 14,
+      "section": "Homework, assignments and feedback",
+      "activity_count": 10,
+      "first_id": "131",
+      "last_id": "140"
+    },
+    {
+      "page": 15,
+      "section": "Question banks, online tests and practice",
+      "activity_count": 10,
+      "first_id": "141",
+      "last_id": "150"
+    },
+    {
+      "page": 16,
+      "section": "Learning gaps and targeted support",
+      "activity_count": 10,
+      "first_id": "151",
+      "last_id": "160"
+    },
+    {
+      "page": 17,
+      "section": "Personal AI Tutor",
+      "activity_count": 10,
+      "first_id": "161",
+      "last_id": "170"
+    },
+    {
+      "page": 18,
+      "section": "Learning support and accessibility",
+      "activity_count": 10,
+      "first_id": "171",
+      "last_id": "180"
+    },
+    {
+      "page": 19,
+      "section": "Preschool and early-years routines",
+      "activity_count": 10,
+      "first_id": "181",
+      "last_id": "190"
+    },
+    {
+      "page": 20,
+      "section": "Projects, portfolios and practical learning",
+      "activity_count": 10,
+      "first_id": "191",
+      "last_id": "200"
+    },
+    {
+      "page": 21,
+      "section": "Student attendance and absence follow-up",
+      "activity_count": 10,
+      "first_id": "201",
+      "last_id": "210"
+    },
+    {
+      "page": 22,
+      "section": "Examination planning and result release",
+      "activity_count": 10,
+      "first_id": "211",
+      "last_id": "220"
+    },
+    {
+      "page": 23,
+      "section": "Exam rooms, papers and answer scripts",
+      "activity_count": 10,
+      "first_id": "221",
+      "last_id": "230"
+    },
+    {
+      "page": 24,
+      "section": "Grade calculation and report cards",
+      "activity_count": 10,
+      "first_id": "231",
+      "last_id": "240"
+    },
+    {
+      "page": 25,
+      "section": "Board examination preparation",
+      "activity_count": 10,
+      "first_id": "241",
+      "last_id": "250"
+    },
+    {
+      "page": 26,
+      "section": "Careers, applications and scholarships",
+      "activity_count": 10,
+      "first_id": "251",
+      "last_id": "260"
+    },
+    {
+      "page": 27,
+      "section": "Sports, houses, clubs and competitions",
+      "activity_count": 10,
+      "first_id": "261",
+      "last_id": "270"
+    },
+    {
+      "page": 28,
+      "section": "Events, trips and community relations",
+      "activity_count": 10,
+      "first_id": "271",
+      "last_id": "280"
+    },
+    {
+      "page": 29,
+      "section": "Trips, excursions and off-site supervision",
+      "activity_count": 10,
+      "first_id": "281",
+      "last_id": "290"
+    },
+    {
+      "page": 30,
+      "section": "Alumni, donors and community partnerships",
+      "activity_count": 10,
+      "first_id": "291",
+      "last_id": "300"
+    },
+    {
+      "page": 31,
+      "section": "Staff attendance and working hours",
+      "activity_count": 10,
+      "first_id": "301",
+      "last_id": "310"
+    },
+    {
+      "page": 32,
+      "section": "Teacher substitution and class cover",
+      "activity_count": 10,
+      "first_id": "311",
+      "last_id": "320"
+    },
+    {
+      "page": 33,
+      "section": "Employee leave, pay changes and staff requests",
+      "activity_count": 10,
+      "first_id": "321",
+      "last_id": "330"
+    },
+    {
+      "page": 34,
+      "section": "Hiring, appointment and staff exit",
+      "activity_count": 10,
+      "first_id": "331",
+      "last_id": "340"
+    },
+    {
+      "page": 35,
+      "section": "Workload, professional development and staff support",
+      "activity_count": 10,
+      "first_id": "341",
+      "last_id": "350"
+    },
+    {
+      "page": 36,
+      "section": "Fee billing, collection and family statements",
+      "activity_count": 10,
+      "first_id": "351",
+      "last_id": "360"
+    },
+    {
+      "page": 37,
+      "section": "Online fee payment and cashier services",
+      "activity_count": 10,
+      "first_id": "361",
+      "last_id": "370"
+    },
+    {
+      "page": 38,
+      "section": "Settlement differences, reversals and refunds",
+      "activity_count": 10,
+      "first_id": "371",
+      "last_id": "380"
+    },
+    {
+      "page": 39,
+      "section": "Concessions, grants and student financial aid",
+      "activity_count": 10,
+      "first_id": "381",
+      "last_id": "390"
+    },
+    {
+      "page": 40,
+      "section": "Uniforms, textbooks and school shop",
+      "activity_count": 10,
+      "first_id": "391",
+      "last_id": "400"
+    },
+    {
+      "page": 41,
+      "section": "Daily bookkeeping and vouchers",
+      "activity_count": 10,
+      "first_id": "401",
+      "last_id": "410"
+    },
+    {
+      "page": 42,
+      "section": "Payments, expenses and bank reconciliation",
+      "activity_count": 10,
+      "first_id": "411",
+      "last_id": "420"
+    },
+    {
+      "page": 43,
+      "section": "Payroll calculation and statutory preparation",
+      "activity_count": 10,
+      "first_id": "421",
+      "last_id": "430"
+    },
+    {
+      "page": 44,
+      "section": "Monthly and annual accounts",
+      "activity_count": 10,
+      "first_id": "431",
+      "last_id": "440"
+    },
+    {
+      "page": 45,
+      "section": "Procurement and vendor management",
+      "activity_count": 10,
+      "first_id": "441",
+      "last_id": "450"
+    },
+    {
+      "page": 46,
+      "section": "Stock, equipment and asset management",
+      "activity_count": 10,
+      "first_id": "451",
+      "last_id": "460"
+    },
+    {
+      "page": 47,
+      "section": "Tendering, contracts and service providers",
+      "activity_count": 10,
+      "first_id": "461",
+      "last_id": "470"
+    },
+    {
+      "page": 48,
+      "section": "Financial controls and audit exceptions",
+      "activity_count": 10,
+      "first_id": "471",
+      "last_id": "480"
+    },
+    {
+      "page": 49,
+      "section": "Budgeting, cash forecasts and cost savings",
+      "activity_count": 10,
+      "first_id": "481",
+      "last_id": "490"
+    },
+    {
+      "page": 50,
+      "section": "Buildings, capital projects and expansion",
+      "activity_count": 10,
+      "first_id": "491",
+      "last_id": "500"
+    },
+    {
+      "page": 51,
+      "section": "Daily bus operations",
+      "activity_count": 10,
+      "first_id": "501",
+      "last_id": "510"
+    },
+    {
+      "page": 52,
+      "section": "Bus routes, fleet and running costs",
+      "activity_count": 10,
+      "first_id": "511",
+      "last_id": "520"
+    },
+    {
+      "page": 53,
+      "section": "Dismissal, pickup and student movement",
+      "activity_count": 10,
+      "first_id": "521",
+      "last_id": "530"
+    },
+    {
+      "page": 54,
+      "section": "Visitor entry and campus security",
+      "activity_count": 10,
+      "first_id": "531",
+      "last_id": "540"
+    },
+    {
+      "page": 55,
+      "section": "Emergency response, drills and family reunification",
+      "activity_count": 10,
+      "first_id": "541",
+      "last_id": "550"
+    },
+    {
+      "page": 56,
+      "section": "Child protection and student support",
+      "activity_count": 10,
+      "first_id": "551",
+      "last_id": "560"
+    },
+    {
+      "page": 57,
+      "section": "Health, wellbeing and counselling",
+      "activity_count": 10,
+      "first_id": "561",
+      "last_id": "570"
+    },
+    {
+      "page": 58,
+      "section": "Hostel rooms, leave and resident welfare",
+      "activity_count": 10,
+      "first_id": "571",
+      "last_id": "580"
+    },
+    {
+      "page": 59,
+      "section": "Menu planning and meal service",
+      "activity_count": 10,
+      "first_id": "581",
+      "last_id": "590"
+    },
+    {
+      "page": 60,
+      "section": "Canteen orders, payments and ingredients",
+      "activity_count": 10,
+      "first_id": "591",
+      "last_id": "600"
+    },
+    {
+      "page": 61,
+      "section": "Repairs and planned maintenance",
+      "activity_count": 10,
+      "first_id": "601",
+      "last_id": "610"
+    },
+    {
+      "page": 62,
+      "section": "Electricity, water and utilities",
+      "activity_count": 10,
+      "first_id": "611",
+      "last_id": "620"
+    },
+    {
+      "page": 63,
+      "section": "Cleaning, sanitation and waste",
+      "activity_count": 10,
+      "first_id": "621",
+      "last_id": "630"
+    },
+    {
+      "page": 64,
+      "section": "Connected equipment and environmental alerts",
+      "activity_count": 10,
+      "first_id": "631",
+      "last_id": "640"
+    },
+    {
+      "page": 65,
+      "section": "Learning resources and equipment bookings",
+      "activity_count": 10,
+      "first_id": "641",
+      "last_id": "650"
+    },
+    {
+      "page": 66,
+      "section": "Library search, reservations and reading services",
+      "activity_count": 10,
+      "first_id": "651",
+      "last_id": "660"
+    },
+    {
+      "page": 67,
+      "section": "Laboratories, computer rooms and workshops",
+      "activity_count": 10,
+      "first_id": "661",
+      "last_id": "670"
+    },
+    {
+      "page": 68,
+      "section": "Shared facilities and inter-school resources",
+      "activity_count": 10,
+      "first_id": "671",
+      "last_id": "680"
+    },
+    {
+      "page": 69,
+      "section": "User access, devices and IT support",
+      "activity_count": 10,
+      "first_id": "681",
+      "last_id": "690"
+    },
+    {
+      "page": 70,
+      "section": "Service monitoring, backups and recovery",
+      "activity_count": 10,
+      "first_id": "691",
+      "last_id": "700"
+    },
+    {
+      "page": 71,
+      "section": "Daily opening, closing and overnight supervision",
+      "activity_count": 10,
+      "first_id": "701",
+      "last_id": "710"
+    },
+    {
+      "page": 72,
+      "section": "Work assignment, approvals and follow-up",
+      "activity_count": 10,
+      "first_id": "711",
+      "last_id": "720"
+    },
+    {
+      "page": 73,
+      "section": "Coordination across departments",
+      "activity_count": 10,
+      "first_id": "721",
+      "last_id": "730"
+    },
+    {
+      "page": 74,
+      "section": "Reports for the principal and school owner",
+      "activity_count": 10,
+      "first_id": "731",
+      "last_id": "740"
+    },
+    {
+      "page": 75,
+      "section": "Policies, compliance and official submissions",
+      "activity_count": 10,
+      "first_id": "741",
+      "last_id": "750"
+    },
+    {
+      "page": 76,
+      "section": "Governing body and committee work",
+      "activity_count": 10,
+      "first_id": "751",
+      "last_id": "760"
+    },
+    {
+      "page": 77,
+      "section": "Multi-campus operations",
+      "activity_count": 10,
+      "first_id": "761",
+      "last_id": "770"
+    },
+    {
+      "page": 78,
+      "section": "School planning and decision testing",
+      "activity_count": 10,
+      "first_id": "771",
+      "last_id": "780"
+    },
+    {
+      "page": 79,
+      "section": "Learning from previous outcomes",
+      "activity_count": 10,
+      "first_id": "781",
+      "last_id": "790"
+    },
+    {
+      "page": 80,
+      "section": "Moving work from existing software",
+      "activity_count": 10,
+      "first_id": "791",
+      "last_id": "800"
+    },
+    {
+      "page": 81,
+      "section": "Admissions, placement and leaving school",
+      "activity_count": 10,
+      "first_id": "801",
+      "last_id": "810"
+    },
+    {
+      "page": 82,
+      "section": "Attendance, family communication and learning support",
+      "activity_count": 10,
+      "first_id": "811",
+      "last_id": "820"
+    },
+    {
+      "page": 83,
+      "section": "Exams, projects and participation",
+      "activity_count": 10,
+      "first_id": "821",
+      "last_id": "830"
+    },
+    {
+      "page": 84,
+      "section": "Teacher absence, substitution and staffing changes",
+      "activity_count": 10,
+      "first_id": "831",
+      "last_id": "840"
+    },
+    {
+      "page": 85,
+      "section": "Fees, payroll, accounts and purchasing",
+      "activity_count": 10,
+      "first_id": "841",
+      "last_id": "850"
+    },
+    {
+      "page": 86,
+      "section": "Transport, handovers, care and meals",
+      "activity_count": 10,
+      "first_id": "851",
+      "last_id": "860"
+    },
+    {
+      "page": 87,
+      "section": "Repairs, stock, utilities and emergencies",
+      "activity_count": 10,
+      "first_id": "861",
+      "last_id": "870"
+    },
+    {
+      "page": 88,
+      "section": "School planning, shared services and continuity",
+      "activity_count": 10,
+      "first_id": "871",
+      "last_id": "880"
+    }
+  ]
+}

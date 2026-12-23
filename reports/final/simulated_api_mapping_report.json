@@ -1,0 +1,86 @@
+{
+  "real_erp_contract_compatibility": "SIMULATED",
+  "tool_count": 20,
+  "tools": {
+    "get_student_profile": {
+      "contract_status": "SIMULATED_INTERFACE",
+      "side_effects": "read_only"
+    },
+    "get_student_attendance": {
+      "contract_status": "SIMULATED_INTERFACE",
+      "side_effects": "read_only"
+    },
+    "get_class_timetable": {
+      "contract_status": "SIMULATED_INTERFACE",
+      "side_effects": "read_only"
+    },
+    "get_exam_results": {
+      "contract_status": "SIMULATED_INTERFACE",
+      "side_effects": "read_only"
+    },
+    "get_fee_balance": {
+      "contract_status": "SIMULATED_INTERFACE",
+      "side_effects": "read_only"
+    },
+    "get_payment_status": {
+      "contract_status": "SIMULATED_INTERFACE",
+      "side_effects": "read_only"
+    },
+    "get_refund_status": {
+      "contract_status": "SIMULATED_INTERFACE",
+      "side_effects": "read_only"
+    },
+    "calculate_refund": {
+      "contract_status": "SIMULATED_INTERFACE",
+      "side_effects": "read_only"
+    },
+    "request_refund_approval": {
+      "contract_status": "SIMULATED_INTERFACE",
+      "side_effects": "approval_request"
+    },
+    "get_teacher_availability": {
+      "contract_status": "SIMULATED_INTERFACE",
+      "side_effects": "read_only"
+    },
+    "get_transport_assignment": {
+      "contract_status": "SIMULATED_INTERFACE",
+      "side_effects": "read_only"
+    },
+    "get_bus_location": {
+      "contract_status": "SIMULATED_INTERFACE",
+      "side_effects": "read_only"
+    },
+    "get_guardian_relationship": {
+      "contract_status": "SIMULATED_INTERFACE",
+      "side_effects": "read_only"
+    },
+    "get_active_policy": {
+      "contract_status": "SIMULATED_INTERFACE",
+      "side_effects": "read_only"
+    },
+    "create_approval_request": {
+      "contract_status": "SIMULATED_INTERFACE",
+      "side_effects": "approval_request"
+    },
+    "create_support_ticket": {
+      "contract_status": "SIMULATED_INTERFACE",
+      "side_effects": "alert_dispatch"
+    },
+    "draft_notification": {
+      "contract_status": "SIMULATED_INTERFACE",
+      "side_effects": "draft_only"
+    },
+    "retrieve_academic_material": {
+      "contract_status": "SIMULATED_INTERFACE",
+      "side_effects": "read_only"
+    },
+    "get_inventory_status": {
+      "contract_status": "SIMULATED_INTERFACE",
+      "side_effects": "read_only"
+    },
+    "verify_execution_result": {
+      "contract_status": "SIMULATED_INTERFACE",
+      "side_effects": "read_only"
+    }
+  }
+}

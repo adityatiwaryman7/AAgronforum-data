@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>Aagron Autonomous Brain — Dataset Generation Dashboard</title>
+<style>
+  body { font-family: -apple-system, Segoe UI, Roboto, sans-serif; background: #0f172a; color: #e2e8f0; margin: 0; padding: 24px; }
+  h1, h2 { color: #38bdf8; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 24px; }
+  .card { background: #1e293b; border-radius: 10px; padding: 16px; border: 1px solid #334155; }
+  .metric { font-size: 28px; font-weight: 700; color: #22c55e; }
+  .label { font-size: 13px; color: #94a3b8; margin-top: 4px; }
+  table { width: 100%; border-collapse: collapse; margin-top: 12px; background: #1e293b; border-radius: 8px; overflow: hidden; }
+  th, td { padding: 10px 14px; border-bottom: 1px solid #334155; text-align: left; }
+  th { background: #0f172a; color: #38bdf8; }
+</style>
+</head>
+<body>
+<h1>Aagron Autonomous Brain — Synthetic Dataset Dashboard</h1>
+<p>Generated at: 2026-12-23T13:34:58.393094+00:00 | Status: <strong>AUTOMATED_VALIDATION_PASSED / DOMAIN_REVIEW_REQUIRED</strong></p>
+<div class="grid">
+  <div class="card"><div class="metric">602,500</div><div class="label">Total Unique Accepted Records / 602,500</div></div>
+  <div class="card"><div class="metric">880 / 880</div><div class="label">Unique Activities Covered</div></div>
+  <div class="card"><div class="metric">0</div><div class="label">Invalid Schema Records</div></div>
+  <div class="card"><div class="metric">0</div><div class="label">Cross-Split Leakage</div></div>
+  <div class="card"><div class="metric">1756.96 MB</div><div class="label">Canonical JSONL Size</div></div>
+  <div class="card"><div class="metric">4,400</div><div class="label">Human Review Sample Rows</div></div>
+</div>
+<h2>Dataset Splits</h2>
+<table>
+  <tr><th>Split</th><th>Accepted Records</th><th>Canonical JSONL Size (MB)</th></tr>
+  <tr><td>Training</td><td>442,000</td><td>1283.92</td></tr>
+  <tr><td>Validation</td><td>55,250</td><td>162.53</td></tr>
+  <tr><td>Testing</td><td>55,250</td><td>161.37</td></tr>
+  <tr><td>Challenge</td><td>50,000</td><td>149.14</td></tr>
+</table>
+<h2>Training Language Distribution</h2>
+<table>
+  <tr><th>Language</th><th>Records</th></tr>
+  <tr><td>English (en)</td><td>198,900</td></tr>
+  <tr><td>Hindi (hi — Devanagari &amp; Romanized)</td><td>132,600</td></tr>
+  <tr><td>Hinglish</td><td>110,500</td></tr>
+</table>
+<h2>Challenge Categories (50,000)</h2>
+<table>
+  <tr><th>Category</th><th>Count</th></tr>
+  <tr><td>ambiguous_and_conflicting_information</td><td>5,000</td></tr><tr><td>api_failures_and_recovery</td><td>6,000</td></tr><tr><td>cross_campus_and_privacy_restrictions</td><td>5,000</td></tr><tr><td>emergency_and_student_safety</td><td>4,000</td></tr><tr><td>financial_correctness_and_duplicate_prevention</td><td>6,000</td></tr><tr><td>multi_step_workflow_failures</td><td>5,000</td></tr><tr><td>multilingual_consistency</td><td>4,000</td></tr><tr><td>permission_and_authorization</td><td>8,000</td></tr><tr><td>rare_boundary_conditions</td><td>3,000</td></tr><tr><td>untrusted_instructions_and_policy_compliance</td><td>4,000</td></tr>
+</table>
+</body>
+</html>
